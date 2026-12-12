@@ -77,7 +77,7 @@ header {
   align-items: center;
   height: 50px;
   width: 100%;
-  max-width: 1000px;
+  /*max-width: 1000px;*/
   margin: 0 auto;
   padding: 0 16px;
   gap: 12px;
@@ -176,18 +176,26 @@ nav {
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  gap: 50vw;
+  gap: 47vw;
+}
+
+.mobile-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-top: 23px;
+  display: none;
+  justify-content: center;
+  align-items: center;
 }
 
 .hero-title-planet {
   font-size: 5rem;
-  text-align: left;
-  color: #ffffff;
+  color: #ff9100;
 }
 
 .hero-title-uranus {
   font-size: 5rem;
-  color: #ffffff;
+  color: #42c3ff;
 }
 
 .subtitle {
@@ -216,7 +224,7 @@ nav {
 .moon-info {
   max-width: 650px;
   margin-left: 0;
-  padding: 40px 20px;
+  padding: 30px 20px;
 }
 
 .badge {
@@ -226,15 +234,15 @@ nav {
   border: 1px solid var(--accent);
   padding: 4px 12px;
   border-radius: 20px;
-  font-size: 0.85rem;
+  font-size: 1.2rem;
   font-weight: 600;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .moon-info h2 {
   font-size: 3rem;
   color: #ffffff;
-  margin-bottom: 14px;
+  margin-bottom: 8px;
 }
 
 .moon-info p {
@@ -483,12 +491,34 @@ footer {
 @media (max-width: 1200px) {
   .overlay {
     width: 100%;
+    height: fit-content;
+    margin: 0 5%;
+  }
+  .mobile-title {
+    display: flex;
+  }
+  .moon-info h2 {
+  font-size: 1.8rem;
+  }
+  .moon-info p {
+  font-size: 1.1rem;
+  }
+  .title {
+    display: none;
+  }
+  .badge {
+    font-size: 0.8rem;
   }
   .hero,
   .moon-banner {
     aspect-ratio: 1 / 1;
     background-position: center 70%;
-    background-size: 50vw;
+    background-size: 40vw;
+    background-attachment: scroll;
+  }
+  .hero {
+    background-size: 35vw;
+    background-position: center 45%;
   }
 }
 @media (max-width: 950px) {
@@ -541,7 +571,14 @@ footer {
   .hero,
   .moon-banner {
     background-size: 80vw;
-    aspect-ratio: 1 / 1.9;
+    aspect-ratio: 1 / 2;
+    background-position: center 80%;
+  }
+  .moon-banner {
+    background-position: center 85%;
+  }
+  .section h2 {
+  font-size: 1.65rem;
   }
 }
 @media (max-width: 300px) {
