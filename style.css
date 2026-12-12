@@ -196,6 +196,7 @@ nav {
 .hero-title-uranus {
   font-size: 5rem;
   color: #42c3ff;
+  margin-right: 5%;
 }
 
 .subtitle {
@@ -349,7 +350,7 @@ nav {
 }
 
 /* Тест */
-#quiz, #links {
+#quiz, #links, footer {
   zoom: 1.5;
 }
 
@@ -513,12 +514,35 @@ footer {
   .moon-info {
     max-width: 850px;
   }
+  .title {
+    gap: 40vw;
+  }
 }
 @media (min-width: 2500px) {
   .hero-title-planet, .hero-title-uranus {
     font-size: 8rem;
   }
 
+}
+@media (min-width: 4000px) {
+  .hero-title-planet, .hero-title-uranus {
+    font-size: 12rem;
+  }
+  .moon-info h2 {
+  font-size: 5rem;
+  }
+  .moon-info p {
+  font-size: 3.3rem;
+  }
+  .badge {
+    font-size: 2.9rem;
+  }
+  .moon-info {
+    max-width: 1200px;
+  }
+  #quiz, #links, footer {
+    zoom: 3;
+  }
 }
 @media (max-width: 1200px) {
   html {
@@ -561,7 +585,7 @@ footer {
   .moon-banner {
     background-size: 60vw;
   }
-  .html, #quiz, #links {
+  .html, #quiz, #links, footer {
     zoom: 1;
   }
 }
