@@ -349,6 +349,13 @@ nav {
 }
 
 /* Тест */
+#quiz {
+  zoom: 1.5;
+}
+
+.container h2 {
+  font-size: 2rem;
+}
 
 .quiz-box {
   background-color: var(--bg-card);
@@ -486,9 +493,7 @@ footer {
     text-decoration: none;
   }
 }
-html {
-  zoom: 1.25;
-}
+
 
 /* Адаптація */
 @media (min-width: 2000px) {
@@ -506,7 +511,7 @@ html {
     font-size: 1.9rem;
   }
   .moon-info {
-    max-width: 800px;
+    max-width: 850px;
   }
 }
 @media (min-width: 2500px) {
