@@ -105,6 +105,11 @@ const quizContainer = document.getElementById("quiz-container");
 const submitBtn = document.getElementById("submit-btn");
 const resultBox = document.getElementById("quiz-result");
 
+// Функція для показу прихованої картинки
+function showImage() {
+  document.getElementById("anime").style.display = "block";
+}
+
 // Вивід запитань та варіантів відповідей на сторінку
 function buildQuiz() {
   quizData.forEach((item, index) => {
