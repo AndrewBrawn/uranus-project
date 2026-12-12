@@ -54,7 +54,6 @@ body {
 /* Хедер */
 
 header {
-  width: 100%;
   background-color: rgba(7, 11, 20, 0.9);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
@@ -63,6 +62,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 100;
+  width: 100%;
 }
 
 .nav-container {
@@ -154,6 +154,7 @@ nav {
   flex-direction: column;
   background-position: 50% center;
   background-size: 50vh;
+  width: 100%;
 }
 
 .hero .overlay {
@@ -182,9 +183,8 @@ nav {
 /* Супутники */
 
 .moon-banner {
-  /*min-height: 100vh;*/
   width: 100%;
-  aspect-ratio: 1 / 2.2;
+  aspect-ratio: 1 / 0.7;
   display: flex;
   background-position: 70% center;
   background-size: 55vh;
@@ -461,13 +461,14 @@ footer {
   }
 }
 
-/* Мобільна адаптація */
+/* Адаптація */
 @media (max-width: 1200px) {
   .overlay {
     width: 100%;
   }
   .hero,
   .moon-banner {
+    aspect-ratio: 1 / 1;
     background-position: center 70%;
     background-size: 50vw;
   }
@@ -482,11 +483,15 @@ footer {
   .overlay {
     background: rgba(0, 0, 0, 0.72);
   }
+  .moon-banner {
+    aspect-ratio: 1 / 1.2;
+  }
 }
 @media (max-width: 600px) {
   .hero,
   .moon-banner {
     background-size: 70vw;
+    aspect-ratio: 1 / 1.3;
   }
 }
 @media (max-width: 500px) {
@@ -496,6 +501,7 @@ footer {
   .hero,
   .moon-banner {
     background-size: 80vw;
+    aspect-ratio: 1 / 1.5;
   }
 
   .nav-container {
@@ -511,5 +517,19 @@ footer {
   }
   .hero h1 {
     font-size: 2.5rem;
+  }
+}
+@media (max-width: 400px) {
+  .hero,
+  .moon-banner {
+    background-size: 80vw;
+    aspect-ratio: 1 / 1.9;
+  }
+}
+@media (max-width: 300px) {
+  .hero,
+  .moon-banner {
+    background-size: 80vw;
+    aspect-ratio: 1 / 2.6;
   }
 }
