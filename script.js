@@ -7,7 +7,7 @@ const quizData = [
       "Просто вирішив бути sigma", 
       "Не витримав цей світ"
     ],
-    correct: 2,
+    correct: 1,
   },
   {
     question: "2. Яка температура на Урані?",
@@ -17,7 +17,7 @@ const quizData = [
       "Температура вчителя після фрази «дістаємо подвійні аркуші»",
       "0 Kelvin, абсолютний chill"
     ],
-    correct: 1,
+    correct: 0,
   },
   {
     question: "3. Що може утворюватися в надрах Урана?",
@@ -27,7 +27,7 @@ const quizData = [
       "Діаманти під величезним тиском",
       "Новий боєць Brawl Stars",
     ],
-    correct: 3,
+    correct: 2,
   },
   {
     question: "4. Скільки триває рік на Урані?",
@@ -37,7 +37,7 @@ const quizData = [
       "exactly 1 день, бо bro lazy",
       "Один урок математики"
     ],
-    correct: 2,
+    correct: 1,
   },
   {
     question: "5. Чому Уран блакитний?",
@@ -47,7 +47,7 @@ const quizData = [
       "Занадто багато Blue Raspberry", 
       "Метан поглинає червоне світло"
     ],
-    correct: 4,
+    correct: 3,
   },
   {
     question: "6. Що станеться, якщо людина спробує приземлитися на Уран?",
@@ -57,7 +57,7 @@ const quizData = [
       "NASA скаже: «Bro thinks he's him»", 
       "Провалиться в атмосферу без твердої поверхні"
     ],
-    correct: 4,
+    correct: 3,
   },
   {
     question: "7. Який найбільший мінус життя на Урані?",
@@ -67,7 +67,7 @@ const quizData = [
       "42 роки без нормального літа", 
       "Усе перелічене, GG"
     ],
-    correct: 4,
+    correct: 3,
   },
   {
     question: "8. Скільки триває доба на Урані?",
@@ -77,7 +77,7 @@ const quizData = [
       "Час там не існує, NPC moment", 
       "24 години, як у нормісів"
     ],
-    correct: 1,
+    correct: 0,
   },
   {
     question: "9. Що було б, якби Уран зіткнувся із Землею?",
@@ -87,7 +87,7 @@ const quizData = [
       "Земля отримала б новий скін", 
       "NASA написало б «My bad»"
     ],
-    correct: 2,
+    correct: 1,
   },
   {
     question: "10. Який життєвий девіз Урана?",
@@ -97,7 +97,7 @@ const quizData = [
       "Лежу, обертаюся, нікого не чіпаю", 
       "If life gives you methane, become a planet 💀"
     ],
-    correct: 3,
+    correct: 2,
   },
 ];
 
