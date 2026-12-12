@@ -626,7 +626,7 @@ footer {
 }
 @media (max-width: 500px) {
   .logo-text {
-    display: none !important;
+    /*display: none !important;*/
   }
   #animeImage {
     width: 80vw;
