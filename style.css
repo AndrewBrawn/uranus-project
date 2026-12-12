@@ -488,6 +488,30 @@ footer {
 }
 
 /* Адаптація */
+@media (min-width: 2000px) {
+  .hero-title-planet, .hero-title-uranus 
+  {
+    font-size: 6rem;
+  }
+    .moon-info h2 {
+  font-size: 4rem;
+  }
+  .moon-info p {
+  font-size: 2.3rem;
+  }
+  .badge {
+    font-size: 1.9rem;
+  }
+  .moon-info {
+    max-width: 800px;
+  }
+}
+@media (min-width: 2500px) {
+  .hero-title-planet, .hero-title-uranus {
+    font-size: 8rem;
+  }
+
+}
 @media (max-width: 1200px) {
   .overlay {
     width: 100%;
