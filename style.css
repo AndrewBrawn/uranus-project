@@ -561,6 +561,9 @@ footer {
   .moon-banner {
     background-size: 60vw;
   }
+  #quiz {
+    zoom: 1;
+  }
 }
 @media (max-width: 800px) {
   .overlay {
@@ -610,7 +613,7 @@ footer {
     background-position: center 80%;
   }
   .moon-banner {
-    background-position: center 85%;
+    background-position: center 80%;
   }
   .section h2 {
   font-size: 1.65rem;
