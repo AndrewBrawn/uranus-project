@@ -672,7 +672,7 @@ footer {
   #quiz,
   #links,
   footer {
-    zoom: 0.8;
+    zoom: 0.9;
   }
 }
 @media (max-width: 300px) {
