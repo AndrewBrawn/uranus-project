@@ -668,6 +668,12 @@ footer {
   .section h2 {
     font-size: 1.65rem;
   }
+  .html,
+  #quiz,
+  #links,
+  footer {
+    zoom: 0.8;
+  }
 }
 @media (max-width: 300px) {
   .hero,
